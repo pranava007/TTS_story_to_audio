@@ -1,0 +1,16 @@
+torch==2.1.0
+torchaudio==2.1.0
+transformers==4.36.2
+accelerate==0.25.0
+TTS==0.22.0
+soundfile==0.12.1
+numpy==1.22.0
+scipy==1.11.2
+
+
+
+# conda create -n story_ai python=3.10 -y
+# conda activate story_ai
+# pip install -r requirements.txt
+# python story_to_audio.py
+# pip install torch==2.1.0+cu118 torchaudio==2.1.0+cu118 --index-url https://download.pytorch.org/whl/cu118
